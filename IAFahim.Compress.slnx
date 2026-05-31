@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/IAFahim.Compress.Bench/IAFahim.Compress.Bench.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/IAFahim.Compress/IAFahim.Compress.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/IAFahim.Compress.Tests/IAFahim.Compress.Tests.csproj" />
+  </Folder>
+</Solution>
